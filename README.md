@@ -33,6 +33,15 @@ cuda-grayscale/
 
 Follow these steps in order on a fresh Ubuntu or WSL2 Ubuntu system.
 
+### 0. Clone the Repository
+
+```bash
+git clone https://github.com/Tahabpoker/cuda-rgb2gray.git
+cd cuda-rgb2gray
+```
+
+Then continue from step 4 (Install OpenCV) if CUDA and GCC 12 are already set up, or from step 1 if starting on a completely fresh system.
+
 ### 1. System Update and Build Tools
 
 ```bash
@@ -100,11 +109,11 @@ The second command should output something like:
 
 ## Project Setup
 
-### 5. Create Project Directory
+### 5. Create Input Directory
+
+The repo does not include the `input-output` directory. Create it manually:
 
 ```bash
-mkdir cuda-grayscale
-cd cuda-grayscale
 mkdir input-output
 ```
 
@@ -114,13 +123,9 @@ mkdir input-output
 cp /path/to/your/image.jpg input-output/input.jpg
 ```
 
-### 7. Create the CUDA Source File
+### 7. Source File
 
-```bash
-touch main.cu
-```
-
-Paste the full program source into `main.cu`.
+`main.cu` is already present in the cloned repository. No action needed.
 
 ---
 
