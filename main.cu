@@ -33,6 +33,10 @@ int main()
     {
         std::cerr << "failed to load image\n";
         return -1;
-        
     }
+    int widht = img.cols;
+    int height  = img.rows;
+    int totalPixels = widht * height;
+
+    
 }
